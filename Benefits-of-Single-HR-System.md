@@ -1,0 +1,16 @@
+![](http://www.24seventalent.com/blog/wp-content/uploads/2017/10/HR.jpeg)
+
+Many [global placements](https://www.globalhunt.in/industry-practices.html) agencies are struggling to manage the huge data of client and candidates upon which they work day and night to deliver high-end results. However, lack of single window system is creating problem to align the data with their operations. The HR of a company is expected to prepare a work plan which adheres to the company’s set policies but also includes local practices and values. Balancing global placement with GLocal approach has always been a challenge for HRs as they have to keep in mind virtual workforce and career development together.
+The workforce has become globally integrated where company’s operations are being managed across borders. The growing dependency on cloud computing has made companies go forward with global operations and local resource. This has added another responsibility among the HR managers of the company. One of the most important jobs of the HR’s these days is retaining the employees. Some of the benefits of a single HR system is as follows;
+
+* Healthy Work Culture-One of the most important benefit of a single HR system is they provide the employees with a healthy work culture. It is very important to have a friendly work atmosphere in order to motivate the employees to work harder. They spend a lot of time in office and hence the work culture must be good in order to ensure the targets are fulfilled in time.
+
+* Additional Work Benefits-Prior to joining a company one of the most important things that a candidate check is the additional work benefits the company is providing. A company must provide additional work benefits to the employee in order to ensure job satisfaction. This will help the company retain its employees for a longer period of time. A single HR system will work systemically and do adequate market research to provide the employees with adequate work benefits.
+
+* Maintaining Records –Another important advantage of a single HR system is they maintain a well-organized employee record which helps them to understand the employees better and retain them for a longer period of time.
+
+* Good Performance must be appreciated-An advantage of a single HR system is appreciation. If an employee performs well and completes a given target in time then his performance must be appreciated. Salary appraisals must also be based on the employees overall performance. This will motivate the employees to work harder as everyone wants to achieve success. Single HR systems are much more efficient and they are aware of the performances of the employees.
+
+* Friendly Rapport between the Employees and the Employers Must Be Maintained-One of the major ways of ensuring the success of an organization is a friendly rapport between the employees and the employers.HR’s make sure that such a rapport is maintained between the employees and the employers.
+
+Retention of employees has definitely become a challenge these days and having a single HR system in your organization will help you retain your employees and attract more candidates to apply for various jobs in your company from time to time.
